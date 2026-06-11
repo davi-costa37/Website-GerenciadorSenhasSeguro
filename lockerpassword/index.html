@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerenciador de Senhas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+    <section class="card" id="loginArea">
+      <h1>Gerenciador de Senhas</h1>
+
+      <input type="email" id="email" placeholder="E-mail">
+      <input type="password" id="senhaLogin" placeholder="Senha da conta">
+
+      <button id="btnEntrar">Entrar</button>
+      <a href="#" id="btnResetSenha">
+        Esqueci minha senha
+      </a>
+      <button id="btnCadastrar" class="secondary">Criar conta</button>
+
+      <p id="msgLogin"></p>
+    </section>
+
+    <section class="card hidden" id="appArea">
+      <div class="topo">
+        <h1>Minhas Senhas</h1>
+        <button id="btnSair" class="danger">Sair</button>
+      </div>
+
+      <input type="password" id="chaveMestre" placeholder="Chave mestra para criptografar/descriptografar">
+
+      <hr>
+
+      <input type="text" id="site" placeholder="Site ou app">
+      <input type="text" id="usuario" placeholder="Usuário ou e-mail">
+      <input type="password" id="senhaSite" placeholder="Senha">
+      <textarea id="observacao" placeholder="Observação"></textarea>
+      
+
+      <button id="btnSalvar">Salvar senha</button>
+
+      <h2>Senhas salvas</h2>
+      <input type="text" id="busca" placeholder="Buscar por site...">
+      <div id="listaSenhas"></div>
+      <div id="listaSenhas"></div>
+
+        <button id="btnExibirMais">
+            Exibir mais
+        </button>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
