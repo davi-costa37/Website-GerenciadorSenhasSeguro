@@ -22,13 +22,13 @@ import {
 } from "https://www.gstatic.com/firebasejs/11.8.1/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyC53lgc_Tm2jrK8Pi5z4K2RT2folreW_-g",
-  authDomain: "meu-site-168f9.firebaseapp.com",
-  projectId: "meu-site-168f9",
-  storageBucket: "meu-site-168f9.firebasestorage.app",
-  messagingSenderId: "1070514361021",
-  appId: "1:1070514361021:web:c5c7075196dbb23d7eddd4",
-  measurementId: "G-WXXZ71B7Y7"
+  apiKey: "",
+  authDomain: "",
+  projectId: "",
+  storageBucket: "",
+  messagingSenderId: "",
+  appId: "",
+  measurementId: ""
 };
 
 const app = initializeApp(firebaseConfig);
